@@ -1,0 +1,8 @@
+<viewsettings>
+  <scheme name="real world">
+    <pois poiName_show="true" poiName_size="12"/>
+    <polys polyName_show="true" polyName_size="12"/>
+  </scheme>
+  <viewport zoom="180" x="90" y="-10"/>
+  <delay value="50"/>
+</viewsettings>

@@ -1,0 +1,10 @@
+<configuration>
+  <input>
+    <net-file value="cruzamento.net.xml"/>
+    <route-files value="cruzamento.rou.xml"/>
+    <additional-files value="predio-rsu.add.xml"/>
+  </input>
+  <time><begin value="0"/><end value="120"/><step-length value="0.1"/></time>
+  <random_number><seed value="1"/></random_number>
+  <gui_only><gui-settings-file value="view.settings.xml"/></gui_only>
+</configuration>
